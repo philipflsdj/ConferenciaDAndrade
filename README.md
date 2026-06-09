@@ -17,7 +17,7 @@ Solução em C#/.NET para o teste técnico **Sistema de Gerenciamento de Confer�
 
 Requisitos:
 
-- .NET SDK 8 ou superior.
+- .NET SDK 9 ou superior.
 
 Executar usando arquivo de entrada:
 
